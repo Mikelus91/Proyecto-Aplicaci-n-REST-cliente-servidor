@@ -1,9 +1,0 @@
-com\service\PedidoService.class
-com\controller\ClienteController.class
-com\ServidorApplication.class
-com\repository\ClienteRepository.class
-com\service\ClienteService.class
-com\controller\PedidoController.class
-com\repository\PedidoRepository.class
-com\model\Cliente.class
-com\model\Pedido.class
